@@ -124,4 +124,4 @@ Los archivos nombrados como `WORKSHOP_..., LAB_... y CERTLAB_... ` corresponden 
 - 🔹 [Tabla Hash](07_estructuras_de_datos_lineales/08_CERTLAB_hash_table.py)
   
 **09. Algoritmos**
-- 🔹[Torre de Hanoi](09_algoritmos/09_CERTLAB_tower_of_hanoi.py)
+- 🔹 [Torre de Hanoi](09_algoritmos/09_CERTLAB_tower_of_hanoi.py)
