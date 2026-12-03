@@ -105,6 +105,7 @@ Los archivos nombrados como `WORKSHOP_..., LAB_... y CERTLAB_... ` corresponden 
 **09. Algoritmos**
 - 🔹 [Método de Bisección](09_algoritmos/04_LAB_bisection_method.py)
 - 🔹 [Ordenamiento Rápido](09_algoritmos/06_LAB_quick_sort.py)
+- 🔹 [Algoritmo Luhn](09_algoritmos/08_LAB_luhn_algorithm.py)
 
 ---
 
