@@ -77,6 +77,9 @@ Los archivos nombrados como `WORKSHOP_..., LAB_... y CERTLAB_... ` corresponden 
 - 🔹 [Búsqueda Binaria](09_algoritmos/03_WORKSHOP_binary_search.py)
 - 🔹 [Ordenamiento Por Mezcla](09_algoritmos/05_WORKSHOP_merge_sort.py)
 
+**10. Grafos y Árboles**
+- 🔹 [Algoritmo de Camino Más Corto](10_grafos_y_arboles/06_WORKSHOP_shortest_path_algorithm.py)
+
 ---
 
 ### 🧪 Laboratorios (`LAB`)
