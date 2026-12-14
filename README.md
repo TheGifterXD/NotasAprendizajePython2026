@@ -111,7 +111,7 @@ Los archivos nombrados como `WORKSHOP_..., LAB_... y CERTLAB_... ` corresponden 
 - 🔹 [Algoritmo Luhn](09_algoritmos/08_LAB_luhn_algorithm.py)
 
 **10. Grafos y Árboles**
-- 🔹 [Convertidor de Lista a Matriz de Adyacencia](10_grafos_y_arboles/06_LAB_adj_list_to_matrix_converter.py)
+- 🔹 [Convertidor de Lista a Matriz de Adyacencia](10_grafos_y_arboles/07_LAB_adj_list_to_matrix_converter.py)
 
 ---
 
