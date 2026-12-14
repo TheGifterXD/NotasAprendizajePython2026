@@ -15,6 +15,7 @@
 
 El contenido está organizado de forma progresiva según los temas y módulos aprendidos:
 
+- **`00_proyectos_y_testeos`**: Pruebas rápidas de código y proyectos personales
 - **`01_fundamentos/`**: Declaración de variables, tipos de datos, operadores e implementación de lógica básica.
 - **`02_ciclos_y_secuencias/`**: Control de flujo condicional, estructuras iterativas `for`/`while` y manipulación de secuencias.
 - **`03_diccionarios_y_conjuntos/`**: Diseño de funciones y gestión de colecciones no ordenadas (diccionarios y conjuntos)
