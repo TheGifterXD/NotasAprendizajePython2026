@@ -21,6 +21,10 @@ El contenido está organizado de forma progresiva según los temas y módulos ap
 - **`04_manejo_de_errores/`**: Control de excepciones mediante bloques `try`/`except` y lanzamiento de errores personalizados con `raise`
 - **`05_clases_y_objetos/`**: Definición de clases, instanciación de objetos y gestión dinámica de atributos.
 - **`06_programacion_orientada_a_objetos/`**: Implementación de los pilares de POO: encapsulación, herencia, polimorfismo y abstracción.
+- **`07_estructuras_de_datos_lineales/`**: Implementación y análisis de arreglos dinámicos, pilas (LIFO), colas (FIFO), listas enlazadas y tablas hash.
+- **`08_recursion/`**: Diseño de funciones recursivas mediante casos base y gestión de la pila de llamadas (*call stack*).
+- **`09_algoritmos/`**: Evaluación de complejidad temporal y espacial (Big O) e implementación de algoritmos de búsqueda y ordenamiento (*Divide and Conquer*).
+- **`10_grafos_y_arboles/`**: Modelado de redes con matrices/listas de adyacencia, recorridos BFS/DFS, árboles jerárquicos, *tries* y colas de prioridad (`heapq`).
 
 ---
 
