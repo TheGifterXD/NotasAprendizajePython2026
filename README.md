@@ -119,6 +119,7 @@ Los archivos nombrados como `WORKSHOP_..., LAB_... y CERTLAB_... ` corresponden 
 **10. Grafos y Árboles**
 - 🔹 [Convertidor de Lista a Matriz de Adyacencia](10_grafos_y_arboles/07_LAB_adj_list_to_matrix_converter.py)
 - 🔹 [Algoritmo de Búsqueda en Profundidad](10_grafos_y_arboles/09_LAB_depth_first_search.py)
+- 🔹 [Algoritmo de Las N Reinas](10_grafos_y_arboles/10_n_queens_algorithm.py)
 
 ---
 
