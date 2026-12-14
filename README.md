@@ -79,6 +79,7 @@ Los archivos nombrados como `WORKSHOP_..., LAB_... y CERTLAB_... ` corresponden 
 
 **10. Grafos y Árboles**
 - 🔹 [Algoritmo de Camino Más Corto](10_grafos_y_arboles/06_WORKSHOP_shortest_path_algorithm.py)
+- 🔹 [Algoritmo de Búsqueda en Anchura](10_grafos_y_arboles/08_WORKSHOP_breadth_first_search.py)
 
 ---
 
