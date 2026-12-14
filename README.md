@@ -105,10 +105,13 @@ Los archivos nombrados como `WORKSHOP_..., LAB_... y CERTLAB_... ` corresponden 
 **08. Recursión**
 - 🔹 [Generador de Rango de Números](08_recursion/03_LAB_range_number_generator.py)
 
-
+**09. Algoritmos**
 - 🔹 [Método de Bisección](09_algoritmos/04_LAB_bisection_method.py)
 - 🔹 [Ordenamiento Rápido](09_algoritmos/06_LAB_quick_sort.py)
 - 🔹 [Algoritmo Luhn](09_algoritmos/08_LAB_luhn_algorithm.py)
+
+**10. Grafos y Árboles**
+- 🔹 [Convertidor de Lista a Matriz de Adyacencia](10_grafos_y_arboles/06_LAB_adj_list_to_matrix_converter.py)
 
 ---
 
