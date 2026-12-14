@@ -1,4 +1,4 @@
-# 🐍 Notas y Proyectos de Aprendizaje en Python (2026-2027)
+# 🐍 Notas y Proyectos de Aprendizaje en Python (2026)
 
 ¡Hola! Bienvenido/a a este repositorio. Aquí documento mi progreso de aprendizaje autodidacta en **Python**, abarcando desde conceptos fundamentales de lógica y sintaxis hasta proyectos prácticos.
 
@@ -118,6 +118,7 @@ Los archivos nombrados como `WORKSHOP_..., LAB_... y CERTLAB_... ` corresponden 
 
 **10. Grafos y Árboles**
 - 🔹 [Convertidor de Lista a Matriz de Adyacencia](10_grafos_y_arboles/07_LAB_adj_list_to_matrix_converter.py)
+- 🔹 [Algoritmo de Búsqueda en Profundidad](10_grafos_y_arboles/09_LAB_depth_first_search.py)
 
 ---
 
