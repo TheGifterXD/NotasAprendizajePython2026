@@ -15,7 +15,7 @@
 
 El contenido está organizado de forma progresiva según los temas y módulos aprendidos:
 
-- **`00_proyectos_y_testeos`**: Pruebas rápidas de código y proyectos personales
+- **`00_proyectos_y_testeos/`**: Pruebas rápidas de código y proyectos personales
 - **`01_fundamentos/`**: Declaración de variables, tipos de datos, operadores e implementación de lógica básica.
 - **`02_ciclos_y_secuencias/`**: Control de flujo condicional, estructuras iterativas `for`/`while` y manipulación de secuencias.
 - **`03_diccionarios_y_conjuntos/`**: Diseño de funciones y gestión de colecciones no ordenadas (diccionarios y conjuntos)
@@ -26,7 +26,7 @@ El contenido está organizado de forma progresiva según los temas y módulos ap
 - **`08_recursion/`**: Diseño de funciones recursivas mediante casos base y gestión de la pila de llamadas (*call stack*).
 - **`09_algoritmos/`**: Evaluación de complejidad temporal y espacial (Big O) e implementación de algoritmos de búsqueda y ordenamiento (*Divide and Conquer*).
 - **`10_grafos_y_arboles/`**: Modelado de redes con matrices/listas de adyacencia, recorridos BFS/DFS, árboles jerárquicos, *tries* y colas de prioridad (`heapq`).
-- **`Programación Dinámica`**: Optimización de problemas con subproblemas superpuestos y subestructura óptima mediante memoización (top-down) y tabulación (bottom-up)
+- **`Programación Dinámica/`**: Optimización de problemas con subproblemas superpuestos y subestructura óptima mediante memoización (top-down) y tabulación (bottom-up)
 
 ---
 
