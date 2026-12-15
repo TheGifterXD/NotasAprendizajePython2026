@@ -7,5 +7,3 @@ def speed_check(speed_mph, speed_limit_kph):
         return 'Warning'
     else:
         return 'Ticket'
-    
-    return speed_mph
