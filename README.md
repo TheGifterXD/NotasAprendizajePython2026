@@ -122,7 +122,7 @@ Los archivos nombrados como `WORKSHOP_..., LAB_... y CERTLAB_... ` corresponden 
 - 🔹 [Algoritmo de Las N Reinas](10_grafos_y_arboles/10_LAB_n_queens_algorithm.py)
 
 **11. Programación Dinámica**
-[Calculador de Enésimo Número de Fibonacci](11_programacion_dinamica/02_LAB_nth_fibonacci_num.py)
+- 🔹 [Calculador de Enésimo Número de Fibonacci](11_programacion_dinamica/02_LAB_nth_fibonacci_num.py)
 
 ---
 
