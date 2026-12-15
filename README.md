@@ -121,6 +121,9 @@ Los archivos nombrados como `WORKSHOP_..., LAB_... y CERTLAB_... ` corresponden 
 - 🔹 [Algoritmo de Búsqueda en Profundidad](10_grafos_y_arboles/09_LAB_depth_first_search.py)
 - 🔹 [Algoritmo de Las N Reinas](10_grafos_y_arboles/10_LAB_n_queens_algorithm.py)
 
+**11. Programación Dinámica**
+[Calculador de Enésimo Número de Fibonacci](11_programacion_dinamica/02_LAB_nth_fibonacci_num.py)
+
 ---
 
 ### 🏆 Proyectos de Certificación (`CERTLAB`)
