@@ -9,3 +9,5 @@ def has_consonant_count(text, target):
             count += 1
 
     return count == target
+
+print(has_consonant_count('Today I killed mother, or maybe it was yesterday', 24)) # True
