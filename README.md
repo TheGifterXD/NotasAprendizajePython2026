@@ -26,7 +26,7 @@ El contenido está organizado de forma progresiva según los temas y módulos ap
 - **`08_recursion/`**: Diseño de funciones recursivas mediante casos base y gestión de la pila de llamadas (*call stack*).
 - **`09_algoritmos/`**: Evaluación de complejidad temporal y espacial (Big O) e implementación de algoritmos de búsqueda y ordenamiento (*Divide and Conquer*).
 - **`10_grafos_y_arboles/`**: Modelado de redes con matrices/listas de adyacencia, recorridos BFS/DFS, árboles jerárquicos, *tries* y colas de prioridad (`heapq`).
-- **`Programación Dinámica/`**: Optimización de problemas con subproblemas superpuestos y subestructura óptima mediante memoización (top-down) y tabulación (bottom-up)
+- **`11_Programacion_dinamica/`**: Optimización de problemas con subproblemas superpuestos y subestructura óptima mediante memoización (top-down) y tabulación (bottom-up)
 
 ---
 
